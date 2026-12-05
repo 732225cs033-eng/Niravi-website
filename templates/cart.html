@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cart | Niravi</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+  <!-- NAVBAR -->
+
+<header class="navbar">
+
+    <a href="/home" class="nav-logo">
+        Niravi
+    </a>
+
+    <nav class="nav-links">
+
+        <a href="/home">
+            Home
+        </a>
+
+        <a href="/customize">
+            Customize
+        </a>
+
+        <a href="/collections">
+            Collections
+        </a>
+
+        <a href="/gallery">
+            Gallery
+        </a>
+
+        <a href="/about">
+            About
+        </a>
+
+    </nav>
+<div class="nav-actions">
+
+    <button class="nav-icon" title="Search">
+        🔍
+    </button>
+
+    <a href="/wishlist" class="wishlist-nav-button" title="Wishlist">
+        ♡
+    </a>
+
+    <a href="/cart" class="cart-nav-button" title="Cart">
+        🛒
+    </a>
+
+    <a href="/login" class="nav-icon profile-nav-button" title="Profile">
+    👤
+</a>
+
+</div>
+
+</header>
+
+
+    <!-- CART HEADER -->
+    <section class="cart-header">
+
+        <p class="cart-breadcrumb">
+            Home / Cart
+        </p>
+
+        <h1>Your Shopping Cart</h1>
+
+        <p>
+            Review your items before checkout.
+        </p>
+
+    </section>
+
+
+    <!-- CART CONTENT -->
+    <main class="cart-page">
+
+        <!-- CART ITEMS -->
+        <section class="cart-items">
+
+            <div class="cart-item">
+
+                <div class="cart-product-image">
+                    👕
+                </div>
+
+                <div class="cart-product-info">
+
+                    <h2>Classic Black T-Shirt</h2>
+
+                    <p>Size: M</p>
+                    <p>Color: Black</p>
+
+                    <button class="remove-item">
+                        Remove
+                    </button>
+
+                </div>
+
+                <div class="cart-quantity">
+
+                    <button>−</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+                <div class="cart-price">
+                    ₹699
+                </div>
+
+            </div>
+
+
+            <div class="cart-item">
+
+                <div class="cart-product-image">
+                    👕
+                </div>
+
+                <div class="cart-product-info">
+
+                    <h2>Oversized White T-Shirt</h2>
+
+                    <p>Size: L</p>
+                    <p>Color: White</p>
+
+                    <button class="remove-item">
+                        Remove
+                    </button>
+
+                </div>
+
+                <div class="cart-quantity">
+
+                    <button>−</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+                <div class="cart-price">
+                    ₹899
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ORDER SUMMARY -->
+        <aside class="order-summary">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <strong>₹1,598</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Delivery</span>
+                <strong>₹49</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Discount</span>
+                <strong>− ₹0</strong>
+            </div>
+
+            <hr>
+
+            <div class="summary-total">
+                <span>Total</span>
+                <strong>₹1,647</strong>
+            </div>
+
+
+            <!-- COUPON -->
+            <div class="coupon-box">
+
+                <h3>Have a coupon?</h3>
+
+                <div class="coupon-input">
+
+                    <input
+                        type="text"
+                        placeholder="Enter coupon code">
+
+                    <button>
+                        Apply
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <button class="checkout-button">
+                <a href="/checkout" class="checkout-button">
+                   Proceed to Checkout
+              </a>
+            </button>
+
+
+            <a href="/collections" class="continue-shopping">
+                ← Continue Shopping
+            </a>
+
+        </aside>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div>
+            <h2>Niravi</h2>
+            <p>Wear Your Imagination.</p>
+        </div>
+
+        <p>© 2026 Niravi. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>

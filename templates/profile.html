@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Niravi | My Profile</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="/home" class="nav-logo">
+            Niravi
+        </a>
+
+        <nav class="nav-links">
+            <a href="/home">Home</a>
+            <a href="/customize">Customize</a>
+            <a href="/collections">Collections</a>
+            <a href="/gallery">Gallery</a>
+            <a href="/about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <a href="/wishlist" class="wishlist-nav-button">
+                ♡
+            </a>
+
+            <a href="/cart" class="cart-nav-button">
+                🛒
+            </a>
+
+            <a href="/profile"
+               class="nav-icon profile-nav-button">
+                👤
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main class="profile-page">
+
+        <section class="profile-card">
+
+            <div class="profile-icon">
+                👤
+            </div>
+
+            <h1>My Profile</h1>
+
+            <div class="profile-details">
+
+                <div class="profile-detail">
+                    <span>Name</span>
+                    <strong>{{ user_name }}</strong>
+                </div>
+
+                <div class="profile-detail">
+                    <span>Email</span>
+                    <strong>{{ user_email }}</strong>
+                </div>
+
+            </div>
+
+            <div class="profile-actions">
+
+                <a href="/orders" class="profile-button">
+                    My Orders →
+                </a>
+
+                <a href="/wishlist" class="profile-button">
+                    My Wishlist ♡
+                </a>
+
+                <a href="/home" class="profile-secondary-button">
+                    ← Back to Home
+                </a>
+
+                <a href="/logout" class="profile-logout-button">
+                    Logout
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

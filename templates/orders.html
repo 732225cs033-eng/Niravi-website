@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Orders | Niravi</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <a href="/home" class="nav-logo">
+            Niravi
+        </a>
+
+        <nav class="nav-links">
+
+            <a href="/home">
+                Home
+            </a>
+
+            <a href="/customize">
+                Customize
+            </a>
+
+            <a href="/collections">
+                Collections
+            </a>
+
+            <a href="/gallery">
+                Gallery
+            </a>
+
+            <a href="/about">
+                About
+            </a>
+
+        </nav>
+        <div class="nav-actions">
+
+    <button class="nav-icon" title="Search">
+        🔍
+    </button>
+
+    <a href="/wishlist" class="wishlist-nav-button" title="Wishlist">
+        ♡
+    </a>
+
+    <a href="/cart" class="cart-nav-button" title="Cart">
+        🛒
+    </a>
+
+    <a href="/login" class="nav-icon profile-nav-button" title="Profile">
+    👤
+</a>
+
+</div>
+
+    </header>
+
+
+    <!-- =========================
+         PAGE HEADER
+    ========================== -->
+
+    <section class="orders-header">
+
+        <p class="orders-breadcrumb">
+            Home / My Orders
+        </p>
+
+        <h1>
+            My Orders
+        </h1>
+
+        <p>
+            Track and manage your Niravi orders.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         ORDERS PAGE
+    ========================== -->
+
+    <main class="orders-page">
+
+
+        <!-- ORDER 1 -->
+
+        <div class="order-card">
+
+
+            <!-- ORDER HEADER -->
+
+            <div class="order-card-header">
+
+                <div>
+
+                    <p class="order-label">
+                        Order Number
+                    </p>
+
+                    <h2>
+                        #NIR20261004
+                    </h2>
+
+                </div>
+
+                <span class="order-status delivered-status">
+                    Delivered
+                </span>
+
+            </div>
+
+
+            <!-- ORDER DATE -->
+
+            <div class="order-date">
+                Ordered on October 4, 2026
+            </div>
+
+
+            <!-- PRODUCTS -->
+
+            <div class="order-products">
+
+
+                <!-- PRODUCT 1 -->
+
+                <div class="order-product">
+
+                    <div class="order-product-image">
+                        👕
+                    </div>
+
+                    <div class="order-product-info">
+
+                        <h3>
+                            Classic Black T-Shirt
+                        </h3>
+
+                        <p>
+                            Size: M · Black
+                        </p>
+
+                        <span>
+                            Qty: 1
+                        </span>
+
+                    </div>
+
+                    <strong>
+                        ₹699
+                    </strong>
+
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+
+                <div class="order-product">
+
+                    <div class="order-product-image">
+                        👕
+                    </div>
+
+                    <div class="order-product-info">
+
+                        <h3>
+                            Oversized White T-Shirt
+                        </h3>
+
+                        <p>
+                            Size: L · White
+                        </p>
+
+                        <span>
+                            Qty: 1
+                        </span>
+
+                    </div>
+
+                    <strong>
+                        ₹899
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- ORDER FOOTER -->
+
+            <div class="order-card-footer">
+
+                <div>
+
+                    <span>
+                        Total Amount
+                    </span>
+
+                    <strong>
+                        ₹1,647
+                    </strong>
+
+                </div>
+
+                <div class="order-actions">
+
+                    <button class="view-order-button">
+                        View Order
+                    </button>
+
+                    <a href="/home" class="buy-again-button">
+                        Buy Again
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ORDER 2 -->
+
+        <div class="order-card">
+
+
+            <div class="order-card-header">
+
+                <div>
+
+                    <p class="order-label">
+                        Order Number
+                    </p>
+
+                    <h2>
+                        #NIR20260928
+                    </h2>
+
+                </div>
+
+                <span class="order-status shipped-status">
+                    Shipped
+                </span>
+
+            </div>
+
+
+            <div class="order-date">
+                Ordered on September 28, 2026
+            </div>
+
+
+            <div class="order-products">
+
+
+                <div class="order-product">
+
+                    <div class="order-product-image">
+                        👕
+                    </div>
+
+                    <div class="order-product-info">
+
+                        <h3>
+                            Oversized Purple T-Shirt
+                        </h3>
+
+                        <p>
+                            Size: L · Purple
+                        </p>
+
+                        <span>
+                            Qty: 1
+                        </span>
+
+                    </div>
+
+                    <strong>
+                        ₹899
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="order-card-footer">
+
+                <div>
+
+                    <span>
+                        Total Amount
+                    </span>
+
+                    <strong>
+                        ₹948
+                    </strong>
+
+                </div>
+
+                <div class="order-actions">
+
+                    <button class="view-order-button">
+                        View Order
+                    </button>
+
+                    <a href="/home" class="buy-again-button">
+                        Buy Again
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ORDER 3 -->
+
+        <div class="order-card">
+
+
+            <div class="order-card-header">
+
+                <div>
+
+                    <p class="order-label">
+                        Order Number
+                    </p>
+
+                    <h2>
+                        #NIR20260915
+                    </h2>
+
+                </div>
+
+                <span class="order-status processing-status">
+                    Processing
+                </span>
+
+            </div>
+
+
+            <div class="order-date">
+                Ordered on September 15, 2026
+            </div>
+
+
+            <div class="order-products">
+
+
+                <div class="order-product">
+
+                    <div class="order-product-image">
+                        👕
+                    </div>
+
+                    <div class="order-product-info">
+
+                        <h3>
+                            Custom Graphic T-Shirt
+                        </h3>
+
+                        <p>
+                            Size: M · White
+                        </p>
+
+                        <span>
+                            Qty: 1
+                        </span>
+
+                    </div>
+
+                    <strong>
+                        ₹799
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="order-card-footer">
+
+                <div>
+
+                    <span>
+                        Total Amount
+                    </span>
+
+                    <strong>
+                        ₹848
+                    </strong>
+
+                </div>
+
+                <div class="order-actions">
+
+                    <button class="view-order-button">
+                        View Order
+                    </button>
+
+                    <a href="/home" class="buy-again-button">
+                        Buy Again
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div>
+
+            <h2>
+                Niravi
+            </h2>
+
+            <p>
+                Wear Your Imagination.
+            </p>
+
+        </div>
+
+        <p>
+            © 2026 Niravi. All rights reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

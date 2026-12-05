@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Niravi | Customize T-Shirt</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="/home" class="nav-logo">
+            Niravi
+        </a>
+
+        <nav class="nav-links">
+            <a href="/home">Home</a>
+            <a href="/customize" class="active">Customize</a>
+            <a href="/collections">Collections</a>
+            <a href="/gallery">Gallery</a>
+            <a href="/about">About</a>
+        </nav>
+
+ 
+
+<div class="nav-actions">
+
+    <button class="nav-icon" title="Search">
+        🔍
+    </button>
+
+    <a href="/wishlist" class="wishlist-nav-button" title="Wishlist">
+        ♡
+    </a>
+
+    <a href="/cart" class="cart-nav-button" title="Cart">
+        🛒
+    </a>
+
+    <a href="/login" class="nav-icon profile-nav-button" title="Profile">
+    👤
+</a>
+
+</div>
+
+    </header>
+
+
+    <!-- CUSTOMIZER -->
+
+    <main class="customizer-page">
+
+        <!-- PAGE HEADER -->
+
+        <section class="customizer-header">
+
+            <p>CREATE YOUR STYLE</p>
+
+            <h1>Customize Your T-Shirt</h1>
+
+            <span>
+                Design something that's completely yours.
+            </span>
+
+        </section>
+
+
+        <!-- CUSTOMIZER AREA -->
+
+        <section class="customizer-area">
+
+
+            <!-- LEFT: STEPS -->
+
+            <aside class="customizer-steps">
+
+                <h2>Customize</h2>
+
+                <div class="custom-step active">
+                    <span>1</span>
+                    <div>
+                        <strong>Select T-Shirt</strong>
+                        <small>Choose your style</small>
+                    </div>
+                </div>
+
+                <div class="custom-step">
+                    <span>2</span>
+                    <div>
+                        <strong>Choose Color</strong>
+                        <small>Select a color</small>
+                    </div>
+                </div>
+
+                <div class="custom-step">
+                    <span>3</span>
+                    <div>
+                        <strong>Select Size</strong>
+                        <small>Choose your size</small>
+                    </div>
+                </div>
+
+                <div class="custom-step">
+                    <span>4</span>
+                    <div>
+                        <strong>Upload Image</strong>
+                        <small>Add your artwork</small>
+                    </div>
+                </div>
+
+                <div class="custom-step">
+                    <span>5</span>
+                    <div>
+                        <strong>Add Text</strong>
+                        <small>Add your message</small>
+                    </div>
+                </div>
+
+                <div class="custom-step">
+                    <span>6</span>
+                    <div>
+                        <strong>Choose Font</strong>
+                        <small>Select your style</small>
+                    </div>
+                </div>
+
+                <div class="custom-step">
+                    <span>7</span>
+                    <div>
+                        <strong>Preview & Add</strong>
+                        <small>Finish your design</small>
+                    </div>
+                </div>
+
+            </aside>
+
+
+            <!-- CENTER: T-SHIRT PREVIEW -->
+
+            <div class="customizer-preview">
+
+                <div class="preview-top">
+
+                    <h2>T-Shirt Preview</h2>
+
+                    <span id="previewSide">
+                        Front
+                    </span>
+
+                </div>
+
+
+                <div class="tshirt-preview-area">
+
+                    <div class="preview-circle"></div>
+
+                    <div
+                        class="tshirt-mockup"
+                        id="tshirtMockup"
+                    >
+
+                        <div
+                            class="tshirt-design"
+                            id="tshirtDesign"
+                        >
+                            Your Design
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FRONT / BACK -->
+
+                <div class="preview-controls">
+
+                    <button
+                        class="preview-side active"
+                        id="frontButton"
+                    >
+                        Front
+                    </button>
+
+                    <button
+                        class="preview-side"
+                        id="backButton"
+                    >
+                        Back
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: CONTROLS -->
+
+            <aside class="customizer-controls">
+
+
+                <!-- T-SHIRT -->
+
+                <div class="control-section">
+
+                    <h3>Select T-Shirt</h3>
+
+                    <div class="shirt-options">
+
+                        <button
+                            class="shirt-option active"
+                            data-style="Classic"
+                        >
+                            Classic
+                        </button>
+
+                        <button
+                            class="shirt-option"
+                            data-style="Oversized"
+                        >
+                            Oversized
+                        </button>
+
+                        <button
+                            class="shirt-option"
+                            data-style="Premium"
+                        >
+                            Premium
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COLOR -->
+
+                <div class="control-section">
+
+                    <h3>Choose Color</h3>
+
+                    <div class="color-options">
+
+                        <button
+                            class="color-option black active"
+                            data-color="#171717"
+                            title="Black"
+                        ></button>
+
+                        <button
+                            class="color-option white"
+                            data-color="#ffffff"
+                            title="White"
+                        ></button>
+
+                        <button
+                            class="color-option purple"
+                            data-color="#6c3bff"
+                            title="Purple"
+                        ></button>
+
+                        <button
+                            class="color-option orange"
+                            data-color="#ff6b35"
+                            title="Orange"
+                        ></button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SIZE -->
+
+                <div class="control-section">
+
+                    <h3>Select Size</h3>
+
+                    <div class="custom-size-options">
+
+                        <button>XS</button>
+                        <button>S</button>
+                        <button class="active">M</button>
+                        <button>L</button>
+                        <button>XL</button>
+                        <button>XXL</button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- UPLOAD -->
+
+                <div class="control-section">
+
+                    <h3>Upload Image</h3>
+
+                    <label class="upload-box">
+
+                        <input
+                            type="file"
+                            id="imageUpload"
+                            accept="image/png,image/jpeg,image/webp"
+                        >
+
+                        <span class="upload-icon">↑</span>
+
+                        <strong>
+                            Upload your design
+                        </strong>
+
+                        <small>
+                            PNG, JPG or WEBP
+                        </small>
+
+                    </label>
+
+                </div>
+
+
+                <!-- TEXT -->
+
+                <div class="control-section">
+
+                    <h3>Add Text</h3>
+
+                    <input
+                        type="text"
+                        id="customText"
+                        class="custom-text-input"
+                        placeholder="Enter your text"
+                    >
+
+                </div>
+
+
+                <!-- FONT -->
+
+                <div class="control-section">
+
+                    <h3>Choose Font</h3>
+
+                    <select
+                        id="fontSelect"
+                        class="font-select"
+                    >
+
+                        <option value="Arial">
+                            Arial
+                        </option>
+
+                        <option value="Georgia">
+                            Georgia
+                        </option>
+
+                        <option value="Verdana">
+                            Verdana
+                        </option>
+
+                        <option value="Courier New">
+                            Courier New
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- TEXT COLOR -->
+
+                <div class="control-section">
+
+                    <h3>Text Color</h3>
+
+                    <input
+                        type="color"
+                        id="textColor"
+                        value="#ffffff"
+                        class="text-color-picker"
+                    >
+
+                </div>
+
+
+                <!-- TEXT SIZE -->
+
+                <div class="control-section">
+
+                    <h3>Text Size</h3>
+
+                    <input
+                        type="range"
+                        id="textSize"
+                        min="14"
+                        max="50"
+                        value="25"
+                        class="text-size-slider"
+                    >
+
+                </div>
+
+
+            </aside>
+
+        </section>
+
+
+        <!-- BOTTOM ACTIONS -->
+
+        <section class="customizer-bottom">
+
+            <button
+                class="reset-button"
+                id="resetButton"
+            >
+                ↺ Reset
+            </button>
+
+            <button
+                class="add-custom-cart"
+                id="addCustomCart"
+            >
+                Add to Cart →
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    Niravi
+                </div>
+
+                <p>
+                    Wear your imagination.
+                    Create your style.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="/home">Home</a>
+                <a href="/collections">Collections</a>
+                <a href="/customize">Customize</a>
+                <a href="/gallery">Gallery</a>
+                <a href="/about">About Us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Customer</h3>
+
+                <a href="/orders">My Orders</a>
+                <a href="/wishlist">Wishlist</a>
+                <a href="/contact">Contact Us</a>
+                <a href="/faq">FAQ</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Get In Touch</h3>
+
+                <p>📧 hello@niravi.com</p>
+                <p>📞 +91 98765 43210</p>
+                <p>📍 Tamil Nadu, India</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Niravi. All rights reserved.
+            </p>
+
+            <p>
+                Custom T-Shirts • Your Design • Your Style
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script
+        src="{{ url_for('static', filename='js/customize.js') }}">
+    </script>
+
+</body>
+
+</html>

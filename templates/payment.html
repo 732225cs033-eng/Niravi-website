@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Payment | Niravi</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <a href="/home" class="nav-logo">
+            Niravi
+        </a>
+
+        <nav class="nav-links">
+
+            <a href="/home">
+                Home
+            </a>
+
+            <a href="/customize">
+                Customize
+            </a>
+
+            <a href="/collections">
+                Collections
+            </a>
+
+            <a href="/gallery">
+                Gallery
+            </a>
+
+            <a href="/about">
+                About
+            </a>
+
+        </nav>
+
+        <div class="nav-actions">
+
+    <button class="nav-icon" title="Search">
+        🔍
+    </button>
+
+    <a href="/wishlist" class="wishlist-nav-button" title="Wishlist">
+        ♡
+    </a>
+
+    <a href="/cart" class="cart-nav-button" title="Cart">
+        🛒
+    </a>
+
+    <a href="/login" class="nav-icon profile-nav-button" title="Profile">
+    👤
+</a>
+
+</div>
+
+    </header>
+
+
+    <!-- =========================
+         PAYMENT HEADER
+    ========================== -->
+
+    <section class="payment-header">
+
+        <p class="payment-breadcrumb">
+            Home / Cart / Checkout / Payment
+        </p>
+
+        <h1>
+            Payment Method
+        </h1>
+
+        <p>
+            Choose your preferred online payment method.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         PAYMENT CONTENT
+    ========================== -->
+
+    <main class="payment-page">
+
+
+        <!-- =========================
+             LEFT SIDE
+        ========================== -->
+
+        <section class="payment-main">
+
+            <div class="payment-card">
+
+
+                <!-- HEADING -->
+
+                <div class="payment-card-heading">
+
+                    <span class="payment-number">
+                        1
+                    </span>
+
+                    <div>
+
+                        <h2>
+                            Choose Payment Method
+                        </h2>
+
+                        <p>
+                            Select one of the secure online payment options below.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================
+                     UPI
+                ========================== -->
+
+                <label class="payment-method">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="upi"
+                        checked>
+
+                    <div class="payment-method-icon">
+                        UPI
+                    </div>
+
+                    <div class="payment-method-info">
+
+                        <strong>
+                            UPI
+                        </strong>
+
+                        <span>
+                            Google Pay, PhonePe, Paytm and other UPI apps
+                        </span>
+
+                    </div>
+
+                </label>
+
+
+                <!-- =========================
+                     CREDIT / DEBIT CARD
+                ========================== -->
+
+                <label class="payment-method">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="card">
+
+                    <div class="payment-method-icon">
+                        💳
+                    </div>
+
+                    <div class="payment-method-info">
+
+                        <strong>
+                            Credit / Debit Card
+                        </strong>
+
+                        <span>
+                            Visa, Mastercard, RuPay and other cards
+                        </span>
+
+                    </div>
+
+                </label>
+
+
+                <!-- =========================
+                     NET BANKING
+                ========================== -->
+
+                <label class="payment-method">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="netbanking">
+
+                    <div class="payment-method-icon">
+                        🏦
+                    </div>
+
+                    <div class="payment-method-info">
+
+                        <strong>
+                            Net Banking
+                        </strong>
+
+                        <span>
+                            Pay securely through your bank
+                        </span>
+
+                    </div>
+
+                </label>
+
+
+                <!-- =========================
+                     SECURITY
+                ========================== -->
+
+                <div class="payment-security">
+
+                    <span>
+                        🔒
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Secure Online Payment
+                        </strong>
+
+                        <p>
+                            Your payment information is protected with secure encryption.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================
+                     PLACE ORDER
+                ========================== -->
+
+                <a href="/success" class="place-order-button">
+
+                     Place Order →
+
+            </a>
+
+
+                <!-- BACK -->
+
+                <a href="/checkout" class="back-to-checkout">
+
+                    ← Back to Checkout
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             RIGHT SIDE
+        ========================== -->
+
+        <aside class="payment-summary">
+
+            <h2>
+                Order Summary
+            </h2>
+
+
+            <!-- PRODUCT 1 -->
+
+            <div class="payment-product">
+
+                <div class="payment-product-image">
+                    👕
+                </div>
+
+                <div class="payment-product-info">
+
+                    <h3>
+                        Classic Black T-Shirt
+                    </h3>
+
+                    <p>
+                        Size: M · Black
+                    </p>
+
+                    <span>
+                        Qty: 1
+                    </span>
+
+                </div>
+
+                <strong>
+                    ₹699
+                </strong>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+
+            <div class="payment-product">
+
+                <div class="payment-product-image">
+                    👕
+                </div>
+
+                <div class="payment-product-info">
+
+                    <h3>
+                        Oversized White T-Shirt
+                    </h3>
+
+                    <p>
+                        Size: L · White
+                    </p>
+
+                    <span>
+                        Qty: 1
+                    </span>
+
+                </div>
+
+                <strong>
+                    ₹899
+                </strong>
+
+            </div>
+
+
+            <hr>
+
+
+            <!-- SUBTOTAL -->
+
+            <div class="payment-summary-row">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong>
+                    ₹1,598
+                </strong>
+
+            </div>
+
+
+            <!-- DELIVERY -->
+
+            <div class="payment-summary-row">
+
+                <span>
+                    Delivery
+                </span>
+
+                <strong>
+                    ₹49
+                </strong>
+
+            </div>
+
+
+            <!-- DISCOUNT -->
+
+            <div class="payment-summary-row">
+
+                <span>
+                    Discount
+                </span>
+
+                <strong>
+                    ₹0
+                </strong>
+
+            </div>
+
+
+            <hr>
+
+
+            <!-- TOTAL -->
+
+            <div class="payment-total">
+
+                <span>
+                    Total
+                </span>
+
+                <strong>
+                    ₹1,647
+                </strong>
+
+            </div>
+
+
+            <!-- SECURE NOTE -->
+
+            <div class="payment-secure-note">
+
+                🔒 Secure & encrypted checkout
+
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div>
+
+            <h2>
+                Niravi
+            </h2>
+
+            <p>
+                Wear Your Imagination.</p>
+
+        </div>
+
+        <p>
+            © 2026 Niravi. All rights reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

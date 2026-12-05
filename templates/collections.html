@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Niravi | Collections</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="/home" class="nav-logo">
+            Niravi
+        </a>
+
+        <nav class="nav-links">
+            <a href="/home">Home</a>
+            <a href="/customize">Customize</a>
+            <a href="/collections" class="active">Collections</a>
+            <a href="/gallery">Gallery</a>
+            <a href="/about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+          <div class="nav-actions">
+
+    <button class="nav-icon" title="Search">
+        🔍
+    </button>
+
+    <a href="/wishlist" class="wishlist-nav-button" title="Wishlist">
+        ♡
+    </a>
+
+    <a href="/cart" class="cart-nav-button" title="Cart">
+        🛒
+    </a>
+
+    <a href="/login" class="nav-icon profile-nav-button" title="Profile">
+    👤
+</a>
+
+</div>
+
+    </header>
+
+
+    <!-- COLLECTIONS PAGE -->
+
+    <main class="collections-page">
+
+        <!-- PAGE HEADER -->
+        <section class="collections-header">
+
+            <p>EXPLORE OUR COLLECTION</p>
+
+            <h1>All T-Shirts</h1>
+
+            <span>
+                Find your style. Choose your design. Wear your imagination.
+            </span>
+
+        </section>
+
+
+        <!-- SHOP AREA -->
+        <section class="shop-area">
+
+            <!-- FILTER SIDEBAR -->
+            <aside class="filter-sidebar">
+
+                <div class="filter-title">
+                    <h2>Filters</h2>
+                    <button>Clear All</button>
+                </div>
+
+
+                <!-- CATEGORY -->
+                <div class="filter-group">
+
+                    <h3>Category</h3>
+
+                    <label>
+                        <input type="radio" name="category" checked>
+                        All T-Shirts
+                    </label>
+
+                    <label>
+                        <input type="radio" name="category">
+                        Men's
+                    </label>
+
+                    <label>
+                        <input type="radio" name="category">
+                        Women's
+                    </label>
+
+                    <label>
+                        <input type="radio" name="category">
+                        Oversized
+                    </label>
+
+                    <label>
+                        <input type="radio" name="category">
+                        Plain
+                    </label>
+
+                </div>
+
+
+                <!-- PRICE -->
+                <div class="filter-group">
+
+                    <h3>Price</h3>
+
+                    <input
+                        type="range"
+                        min="199"
+                        max="999"
+                        value="599"
+                        class="price-slider"
+                    >
+
+                    <div class="price-range">
+                        <span>₹199</span>
+                        <span>₹999</span>
+                    </div>
+
+                </div>
+
+
+                <!-- COLOR -->
+                <div class="filter-group">
+
+                    <h3>Color</h3>
+
+                    <label>
+                        <input type="checkbox">
+                        Black
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        White
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Purple
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Orange
+                    </label>
+
+                </div>
+
+
+                <!-- SIZE -->
+                <div class="filter-group">
+
+                    <h3>Size</h3>
+
+                    <div class="size-options">
+
+                        <button>XS</button>
+                        <button>S</button>
+                        <button>M</button>
+                        <button>L</button>
+                        <button>XL</button>
+                        <button>XXL</button>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+
+            <!-- PRODUCTS -->
+            <div class="products-area">
+
+                <!-- TOP BAR -->
+                <div class="products-topbar">
+
+                    <div class="category-tabs">
+
+                        <button class="active">All</button>
+                        <button>Men</button>
+                        <button>Women</button>
+                        <button>Oversized</button>
+
+                    </div>
+
+                    <div class="sort-box">
+
+                        <label for="sort">Sort:</label>
+
+                        <select id="sort">
+                            <option>Featured</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Newest</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT GRID -->
+                <div class="collections-product-grid">
+
+
+                    <!-- PRODUCT 1 -->
+                    <div class="collection-product-card">
+
+                        <div class="collection-product-image">
+
+                            <span class="product-badge">
+                                Trending
+                            </span>
+
+                            <button class="collection-heart">
+                                ♡
+                            </button>
+
+                            <div class="collection-shirt">
+                                👕
+                            </div>
+
+                        </div>
+
+                        <div class="collection-product-info">
+
+                            <p class="product-category">
+                                Oversized T-Shirt
+                            </p>
+
+                            <h3>Adventure Vibes</h3>
+
+                            <div class="collection-product-bottom">
+
+                                <strong>₹499</strong>
+
+                                <button>
+                                    Add to Cart
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 2 -->
+                    <div class="collection-product-card">
+
+                        <div class="collection-product-image">
+
+                            <button class="collection-heart">
+                                ♡
+                            </button>
+
+                            <div class="collection-shirt">
+                                👕
+                            </div>
+
+                        </div>
+
+                        <div class="collection-product-info">
+
+                            <p class="product-category">
+                                Classic T-Shirt
+                            </p>
+
+                            <h3>Good Vibes Only</h3>
+
+                            <div class="collection-product-bottom">
+
+                                <strong>₹499</strong>
+
+                                <button>
+                                    Add to Cart
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 3 -->
+                    <div class="collection-product-card">
+
+                        <div class="collection-product-image">
+
+                            <button class="collection-heart">
+                                ♡
+                            </button>
+
+                            <div class="collection-shirt">
+                                👕
+                            </div>
+
+                        </div>
+
+                        <div class="collection-product-info">
+
+                            <p class="product-category">
+                                Premium T-Shirt
+                            </p>
+
+                            <h3>Ocean Soul</h3>
+
+                            <div class="collection-product-bottom">
+
+                                <strong>₹549</strong>
+
+                                <button>
+                                    Add to Cart
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 4 -->
+                    <div class="collection-product-card">
+
+                        <div class="collection-product-image">
+
+                            <button class="collection-heart">
+                                ♡
+                            </button>
+
+                            <div class="collection-shirt">
+                                👕
+                            </div>
+
+                        </div>
+
+                        <div class="collection-product-info">
+
+                            <p class="product-category">
+                                Oversized T-Shirt
+                            </p>
+
+                            <h3>Better Days</h3>
+
+                            <div class="collection-product-bottom">
+
+                                <strong>₹499</strong>
+
+                                <button>
+                                    Add to Cart
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 5 -->
+                    <div class="collection-product-card">
+
+                        <div class="collection-product-image">
+
+                            <button class="collection-heart">
+                                ♡
+                            </button>
+
+                            <div class="collection-shirt">
+                                👕
+                            </div>
+
+                        </div>
+
+                        <div class="collection-product-info">
+
+                            <p class="product-category">
+                                Classic T-Shirt
+                            </p>
+
+                            <h3>Minimal Line Art</h3>
+
+                            <div class="collection-product-bottom">
+
+                                <strong>₹499</strong>
+
+                                <button>
+                                    Add to Cart
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 6 -->
+                    <div class="collection-product-card">
+
+                        <div class="collection-product-image">
+
+                            <span class="product-badge">
+                                New
+                            </span>
+
+                            <button class="collection-heart">
+                                ♡
+                            </button>
+
+                            <div class="collection-shirt">
+                                👕
+                            </div>
+
+                        </div>
+
+                        <div class="collection-product-info">
+
+                            <p class="product-category">
+                                Premium T-Shirt
+                            </p>
+
+                            <h3>Butterfly Dream</h3>
+
+                            <div class="collection-product-bottom">
+
+                                <strong>₹549</strong>
+
+                                <button>
+                                    Add to Cart
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <div class="footer-logo">Niravi</div>
+                <p>
+                    Wear your imagination.
+                    Create your style.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="/home">Home</a>
+                <a href="/collections">Collections</a>
+                <a href="/customize">Customize</a>
+                <a href="/about">About Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Customer</h3>
+                <a href="/orders">My Orders</a>
+                <a href="/wishlist">Wishlist</a>
+                <a href="/contact">Contact Us</a>
+                <a href="/faq">FAQ</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Get In Touch</h3>
+                <p>📧 hello@niravi.com</p>
+                <p>📞 +91 98765 43210</p>
+                <p>📍 Tamil Nadu, India</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Niravi. All rights reserved.</p>
+
+            <p>
+                Custom T-Shirts • Your Design • Your Style
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

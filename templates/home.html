@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Niravi | Home</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+       {% if user_name %}
+        <p class="welcome-user">Welcome, {{ user_name }} 👋</p>
+    {% endif %}
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <a href="/home" class="nav-logo">
+            Niravi
+        </a>
+
+        <nav class="nav-links">
+            <a href="/home" class="active">Home</a>
+            <a href="/customize">Customize</a>
+            <a href="/collections">Collections</a>
+            <a href="/gallery">Gallery</a>
+            <a href="/about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <div class="nav-actions">
+
+    <button class="nav-icon" title="Search">
+        🔍
+    </button>
+
+    <a href="/wishlist" class="wishlist-nav-button" title="Wishlist">
+        ♡
+    </a>
+
+    <a href="/cart" class="cart-nav-button" title="Cart">
+        🛒
+    </a>
+
+   {% if user_name %}
+    <a href="/profile" class="nav-icon profile-nav-button" title="{{ user_email }}">
+        👤
+    </a>
+{% else %}
+    <a href="/login" class="nav-icon profile-nav-button" title="Login">
+        👤
+    </a>
+{% endif %}
+
+</div>
+
+    </header>
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main>
+
+
+        <!-- =========================
+             HERO SECTION
+        ========================== -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-small-title">
+                    CUSTOM T-SHIRTS
+                </p>
+
+                <h1>
+                    Wear Your
+                    <span>Imagination</span>
+                </h1>
+
+                <p class="hero-description">
+                    Create a T-shirt that's uniquely yours.
+                    Upload your design, add your style,
+                    and wear what represents you.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="/customize" class="primary-button">
+                        Customize Now →
+                    </a>
+
+                    <a href="/collections" class="secondary-button">
+                        Explore Designs
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="hero-circle"></div>
+
+                <div class="shirt-card shirt-one">
+                    👕
+                </div>
+
+                <div class="shirt-card shirt-two">
+                    👕
+                </div>
+
+                <div class="shirt-card shirt-three">
+                    👕
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FEATURE STRIP
+        ========================== -->
+
+        <section class="features">
+
+            <div class="feature-item">
+
+                <div class="feature-icon">
+                    ✦
+                </div>
+
+                <div>
+                    <h3>Premium Quality</h3>
+                    <p>High-quality fabrics</p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-item">
+
+                <div class="feature-icon">
+                    ➜
+                </div>
+
+                <div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick & safe delivery</p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-item">
+
+                <div class="feature-icon">
+                    ✎
+                </div>
+
+                <div>
+                    <h3>Fully Customizable</h3>
+                    <p>Make it truly yours</p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-item">
+
+                <div class="feature-icon">
+                    ✓
+                </div>
+
+                <div>
+                    <h3>Secure Payments</h3>
+                    <p>100% secure checkout</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             TRENDING PRODUCTS
+        ========================== -->
+
+        <section class="trending-section">
+
+            <div class="section-heading">
+
+                <p>
+                    EXPLORE OUR COLLECTION
+                </p>
+
+                <h2>
+                    Trending Designs
+                </h2>
+
+                <span>
+                    Discover designs that are made to stand out.
+                </span>
+
+            </div>
+
+
+            <div class="product-grid">
+
+
+                <!-- PRODUCT 1 -->
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <div class="shirt-placeholder">
+                            👕
+                        </div>
+
+                        <button class="wishlist">
+                            ♡
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Adventure Vibes
+                        </h3>
+
+                        <p>
+                            Oversized T-Shirt
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                ₹499
+                            </strong>
+
+                            <button>
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <div class="shirt-placeholder">
+                            👕
+                        </div>
+
+                        <button class="wishlist">
+                            ♡
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Good Vibes Only
+                        </h3>
+
+                        <p>
+                            Classic T-Shirt
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                ₹499
+                            </strong>
+
+                            <button>
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <div class="shirt-placeholder">
+                            👕
+                        </div>
+
+                        <button class="wishlist">
+                            ♡
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Ocean Soul
+                        </h3>
+
+                        <p>
+                            Premium T-Shirt
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                ₹549
+                            </strong>
+
+                            <button>
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <div class="shirt-placeholder">
+                            👕
+                        </div>
+
+                        <button class="wishlist">
+                            ♡
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Better Days
+                        </h3>
+
+                        <p>
+                            Oversized T-Shirt
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                ₹499
+                            </strong>
+
+                            <button>
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIEW ALL -->
+
+            <div class="view-all-container">
+
+                <a href="/collections" class="view-all-button">
+                    View All Designs →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CUSTOMIZE PROMO
+        ========================== -->
+
+        <section class="customize-promo">
+
+            <div class="promo-content">
+
+                <p class="promo-label">
+                    MAKE IT YOURS
+                </p>
+
+                <h2>
+                    Your Idea.
+                    <span>Your T-Shirt.</span>
+                </h2>
+
+                <p>
+                    Turn your creativity into something you can wear.
+                    Upload your artwork, add text, choose your style,
+                    and create a T-shirt that's completely yours.
+                </p>
+
+                <a href="/customize" class="promo-button">
+                    Start Customizing →
+                </a>
+
+            </div>
+
+
+            <div class="promo-visual">
+
+                <div class="promo-circle"></div>
+
+                <div class="promo-shirt">
+                    👕
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+
+            <!-- BRAND -->
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    Niravi
+                </div>
+
+                <p>
+                    Wear your imagination.
+                    Create your style.
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-column">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="/home">
+                    Home
+                </a>
+
+                <a href="/collections">
+                    Collections
+                </a>
+
+                <a href="/customize">
+                    Customize
+                </a>
+
+                <a href="/about">
+                    About Us
+                </a>
+
+            </div>
+
+
+            <!-- CUSTOMER -->
+
+            <div class="footer-column">
+
+                <h3>
+                    Customer
+                </h3>
+
+                <a href="/orders">
+                    My Orders
+                </a>
+
+                <a href="/wishlist">
+                    Wishlist
+                </a>
+
+                <a href="/contact">
+                    Contact Us
+                </a>
+
+                <a href="/faq">
+                    FAQ
+                </a>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-column">
+
+                <h3>
+                    Get In Touch
+                </h3>
+
+                <p>
+                    📧 hello@niravi.com
+                </p>
+
+                <p>
+                    📞 +91 90927 37938
+                </p>
+
+                <p>
+                    📞 +91 90927 38496
+                </p>
+
+                <p>
+                    📍 Tamil Nadu, India
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Niravi. All rights reserved.
+            </p>
+
+            <p>
+                Custom T-Shirts • Your Design • Your Style
+            </p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>
